@@ -1,0 +1,28 @@
+:root { --brand:#9d174d; --bg:#f7f5f6; --line:#e7e2e4; --muted:#6b6468; }
+* { box-sizing:border-box; }
+body { margin:0; font:15px/1.45 system-ui,sans-serif; background:var(--bg); color:#221c1f; }
+header { background:var(--brand); color:#fff; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; }
+nav { display:flex; gap:4px; overflow-x:auto; padding:8px 16px; background:#fff; border-bottom:1px solid var(--line); }
+nav button { background:none; color:#221c1f; border:0; white-space:nowrap; }
+nav button.on { background:#fce7f0; color:var(--brand); font-weight:600; }
+main { padding:16px; max-width:1100px; margin:auto; }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:14px; }
+.grid { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); }
+.stat b { display:block; font-size:24px; }
+.muted { color:var(--muted); font-size:13px; }
+.scroll { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; }
+th,td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-size:13px; color:var(--muted); }
+button { font:inherit; padding:7px 12px; border-radius:7px; border:1px solid var(--brand); background:var(--brand); color:#fff; cursor:pointer; margin:2px; }
+button.alt { background:#fff; color:var(--brand); }
+button:disabled { opacity:.5; }
+input,select,textarea { font:inherit; padding:8px; border:1px solid #cfc7cb; border-radius:7px; width:100%; background:#fff; }
+label { display:block; margin-bottom:10px; font-size:13px; color:var(--muted); }
+.badge { display:inline-block; padding:2px 8px; border-radius:99px; background:#eee; font-size:12px; font-weight:600; }
+.ACTIVE,.active,.DELIVERED,.VERIFIED { background:#dcfce7; color:#166534; }
+.pending,.PLACED,.SUBMITTED,.AWAITING,.COD { background:#fef3c7; color:#92400e; }
+.blocked,.CANCELLED,.REJECTED { background:#fee2e2; color:#991b1b; }
+.login { max-width:380px; margin:8vh auto; }
+img.thumb { width:48px; height:48px; object-fit:cover; border-radius:6px; background:#eee; }
+#toast { position:fixed; bottom:16px; left:50%; transform:translateX(-50%); background:#221c1f; color:#fff; padding:10px 16px; border-radius:8px; display:none; z-index:9; max-width:90vw; }
